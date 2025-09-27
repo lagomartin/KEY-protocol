@@ -91,5 +91,5 @@ El sistema actual de reporte no sirve eficientemente a ninguna de las partes. Es
 
 * **Documentación Original:** (https://drive.google.com/drive/folders/16r_XB9_raOtDgPoWJEm3QNomtTQXlydk?usp=sharing)
 * **Diagramas de Flujo:** [Link a las imágenes PNG]
-* **Equipo de Apoyo:** Estaremos disponibles en [Canal de Discord/Telegram] para resolver dudas.
+* **Equipo de Apoyo:** Estaremos disponibles en (https://discord.gg/kFJwfrjBZ) para resolver dudas.
 * **Nodos y APIs:** Proveeremos acceso a un nodo de testnet de Astar/Moonbase.
